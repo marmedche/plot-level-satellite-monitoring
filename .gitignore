@@ -1,0 +1,19 @@
+# Data are not part of this repository (survey data are confidential; satellite and
+# reanalysis exports are large and reproducible from the notebooks).
+01.Inputs/
+02.Outputs/
+data/
+*.csv
+*.tif
+*.tiff
+*.nc
+*.shp
+*.dbf
+*.shx
+*.prj
+*.gpkg
+*.zip
+.ipynb_checkpoints/
+__pycache__/
+.Rhistory
+.RData

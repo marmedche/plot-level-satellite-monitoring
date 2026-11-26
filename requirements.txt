@@ -1,0 +1,5 @@
+# Python (notebooks)
+earthengine-api
+pandas
+numpy
+scipy

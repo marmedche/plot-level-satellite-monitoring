@@ -1,0 +1,12 @@
+# R packages used by the scripts in R/
+terra
+sf
+dplyr
+tidyr
+readr
+purrr
+stringr
+tibble
+ggplot2
+patchwork
+scales
